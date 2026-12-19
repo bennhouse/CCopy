@@ -1,7 +1,5 @@
 # CCopy
 
-Il nome sta per "carbon copy", copia carbone. Prima si chiamava Spare: i backup fatti allora vengono riconosciuti, e al primo nuovo backup la cartella `Backup Spare` diventa `Backup CCopy`.
-
 Piccola app per Mac che copia su richiesta le cartelle scelte, per esempio un vault di Obsidian.
 
 ## Uso

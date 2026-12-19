@@ -1,7 +1,7 @@
 # Changelog
 
 ## Non rilasciata
-- Spare diventa CCopy, da "carbon copy". Nuova icona: fogli di carta carbone su carta. Elenco e backup già fatti restano validi.
+- Nuova icona: fogli di carta carbone su carta.
 - Le cronologie Git con almeno 300 oggetti sciolti vengono compattate prima della copia. Si disattiva per ogni cartella.
 - "Confronta con l'originale" distingue le modifiche fatte dopo il backup dalle differenze sospette.
 
